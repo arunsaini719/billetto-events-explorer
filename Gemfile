@@ -17,7 +17,7 @@ gem "stimulus-rails"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
-gem "clerk-sdk-ruby", "~> 9.0", require: "clerk"
+gem "clerk-sdk-ruby", "~> 9.1", require: "clerk"
 gem "httparty", "~> 0.25"
 gem "pagy", "~> 43.8"
 gem "rails_event_store", "~> 3.2"
